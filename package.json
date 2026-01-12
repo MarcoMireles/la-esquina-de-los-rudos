@@ -40,7 +40,7 @@
     "gulp-minify": "^3.1.0",
     "gulp-postcss": "^8.0.0",
     "gulp-replace": "^1.0.0",
-    "gulp-sass": "^4.0.2",
+    "gulp-sass": "^6.0.1",
     "gulp-sourcemaps": "^2.6.5",
     "gulp-wp-pot": "^2.3.4",
     "gulp-zip": "^4.2.0",
